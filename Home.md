@@ -1,1 +1,1 @@
-Welcome to the DocTraining wiki!
+Welcome to mblomert's wiki!

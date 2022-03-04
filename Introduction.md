@@ -10,5 +10,3 @@ This is mblomert's GitHub repository for learning Wiki documentation with markdo
 ### Here's a H3
 
 ![This is a mobile suit](https://github.com/mblomert/documentation-examples/blob/main/GitHub_Example.jpeg)
-
-[mblomert@yahoo.com](mailto:mblomert@yahoo.com)

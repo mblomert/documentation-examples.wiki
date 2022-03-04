@@ -9,3 +9,5 @@ Content
 | Item 3 | Item 3 Description | Item 3 API Name
 ### Here's a H3
 Content
+
+![This is a mobile suit](https://github.com/mblomert/documentation-examples/blob/main/GitHub_Example.jpeg)

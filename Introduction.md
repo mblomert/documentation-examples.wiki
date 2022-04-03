@@ -1,7 +1,3 @@
-# Overview
-This is mblomert's GitHub repository for learning Wiki documentation with markdown.
-## Here's a H2
-
 | Column 1 | Column 2 | Column 3 |
 --- | --- | --- |
 | Item 1 | Item 1 Description | Item 1 API Name
